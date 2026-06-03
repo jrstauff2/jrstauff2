@@ -22,5 +22,7 @@ Interactive 3D tolerance stack analysis — load a STEP assembly, click faces to
 ## Skills
 
 **Mechanical:** Precision mechanism design, tolerance analysis, GD&T, DFMA, FEA, Siemens NX, SolidWorks
+
 **Software:** Python, OpenCASCADE, C, embedded systems, AI/LLM integration
+
 **Fabrication:** CNC machining, 3D printing, electronics, microcontrollers
